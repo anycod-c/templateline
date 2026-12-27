@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "case_id": "EXAMPLE-not-a-formal-case",
+  "metadata": {
+    "purpose": "synthetic minimal invocation example only; not an official case or prepared answer",
+    "language": "zh-CN"
+  },
+  "slides": [
+    {
+      "id": "example-cover",
+      "kind": "cover",
+      "title": "示例：把真实材料放进目标模板",
+      "subtitle": "TemplateLine 最小调用（合成示例，非正式结果）",
+      "notes": "示例讲稿：这是一份只用来说明接口的合成输入；正式任务必须从实际材料重写备注与证据。",
+      "evidence": [
+        {
+          "source": "synthetic:example",
+          "locator": "examples/minimal_spec.json#example-cover"
+        }
+      ]
+    },
+    {
+      "id": "example-content",
+      "kind": "content",
+      "title": "两条要核对的边界",
+      "bullets": [
+        "这个示例只验证安装与接口，不是任何正式案例的答案。",
+        "正式使用时，把文案、讲稿与定位替换成实际材料的真实内容。"
+      ],
+      "notes": "示例讲稿：正式结果要保留逐页来源，并运行真实渲染与 verify。",
+      "evidence": [
+        {
+          "source": "synthetic:example",
+          "locator": "examples/minimal_spec.json#example-content"
+        }
+      ]
+    }
+  ]
+}
